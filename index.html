@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dulce Galleta</title>
+    <link rel="preload" href="28_normalize.css" as="style">
+    <link rel="stylesheet" href="28_normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Galletas_styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1 class="titulo">Dulce Galleta <span>Tienda artesanal</span></h1>
+</header>
+
+<div class="nav-bg">
+    <nav class="navegacion-principal contenedor">
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Promociones</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</div>
+
+<section class="hero">
+    <div class="contenido-hero">
+        <h2>Las mejores galletas caseras</h2>
+        <p>Hechas con ingredientes frescos y mucho amor</p>
+        <a class="boton" href="#contacto">Comprar ahora</a>
+    </div>
+</section>
+
+<main class="contenedor">
+    <h2>Nuestras Galletas</h2>
+
+    <div class="servicios">
+
+        <section class="servicio">
+            <img src="https://www.pequerecetas.com/wp-content/uploads/2013/04/galletas-de-chocolate-con-chispas-chocolate-blanco.jpeg" alt="Galletas de chocolate">
+            <h3>Galletas de Chocolate</h3>
+            <p>
+                Deliciosas galletas con chispas de chocolate recién horneadas.
+                Crujientes por fuera y suaves por dentro.
+            </p>
+        </section>
+
+        <section class="servicio">
+            <img src="https://annaspasteleria.com/images/2019post/_twitterShareImage/DSC_3191web.jpg" alt="Galletas de avena">
+            <h3>Galletas de Avena</h3>
+            <p>
+                Galletas nutritivas hechas con avena natural.
+                Perfectas para un snack saludable.
+            </p>
+        </section>
+
+        <section class="servicio">
+            <img src="https://www.hola.com/horizon/landscape/2fdc7bc56445-galletas-mantequilla-t.jpg" alt="Galletas de mantequilla">
+            <h3>Galletas de Mantequilla</h3>
+            <p>
+                Galletas clásicas con sabor suave y dulce,
+                ideales para acompañar con café o leche.
+            </p>
+        </section>
+
+    </div>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <form class="formulario">
+            <fieldset>
+                <legend>Haz tu pedido</legend>
+
+                <div class="campo">
+                    <label>Nombre</label>
+                    <input type="text" placeholder="Tu nombre" required>
+                </div>
+
+                <div class="campo">
+                    <label>Teléfono</label>
+                    <input type="tel" placeholder="Tu teléfono" required>
+                </div>
+
+                <div class="campo">
+                    <label>Correo</label>
+                    <input type="email" placeholder="Tu correo" required>
+                </div>
+
+                <div class="campo">
+                    <label>Pedido</label>
+                    <textarea required></textarea>
+                </div>
+
+                <div class="campo">
+                    <input class="boton" type="submit" value="Enviar pedido">
+                </div>
+
+            </fieldset>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Tienda Dulce Galleta - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
